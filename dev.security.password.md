@@ -1,6 +1,6 @@
 
-아래와 같이 one way hash function을 사용하여 digest를 생성하여 저장하는 방식을 택한다. 
-password -> one-way hash function -> digest
+아래와 같이 one way hash function을 사용하여 digest를 생성하여 저장하는 방식을 택한다.
+- password -> one-way hash function -> digest
 
 hash function은 기본적으로 짧은 시간안에 데이터를 검색하기 위해 만들어진 방법이나 암호학에서 널리 쓰이며, 한계를 갖고 있다. 
   - 인식 가능성 (recognizability) : rainbow table
@@ -10,7 +10,7 @@ hash function은 기본적으로 짧은 시간안에 데이터를 검색하기 �
   - salting : 원래의 문자열 + 임의의 문자열(salt) -> hashing -> digest. 
   - key stretching : recursive 하게 hashing 하도록 하게 하여 시간을 오래 소요하게 한다. 
 
-- adaptive key derivation function 
+adaptive key derivation function 
   - PBKDF2
   - bcrypt
   - scrypt
