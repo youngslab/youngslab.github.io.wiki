@@ -1,48 +1,8 @@
+## Libraries
+  - shared lib
+  - static lib
+  - dynamic load.
 
-## Experiments
-
-* libfoo
-
-```
-> readelf -d libfoo.so                                                                                                                                                               
-Dynamic section at offset 0xdf8 contains 26 entries:
-  Tag        Type                         Name/Value
- 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
- 0x000000000000000e (SONAME)             Library soname: [libfoo.so]
-```
-
-* libbar
-
-```
-> readelf -d libbar.so                                                                                                                                                               Dynamic section at offset 0xe28 contains 23 entries:
-  Tag        Type                         Name/Value
- 0x0000000000000001 (NEEDED)             Shared library: [libfoo.so]
- 0x000000000000000e (SONAME)             Library soname: [libbar.so]
- 0x000000000000000f (RPATH)              Library rpath: [/xxx/shared_lib_link_info/build]
-```
-
-* app
-
-```
-> readelf -d app                                                                                                                                                                     
-Dynamic section at offset 0x1dd8 contains 29 entries:
-  Tag        Type                         Name/Value
- 0x0000000000000001 (NEEDED)             Shared library: [libbar.so]
- 0x0000000000000001 (NEEDED)             Shared library: [libfoo.so]
- 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]
- 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
- 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
- 0x000000000000000f (RPATH)              Library rpath: [xxx/shared_lib_link_info/build]
-```
-
-
-```cmake
-add_library (foo SHARED foo.cpp)
-add_library (bar SHARED bar.cpp ) #include <foo.h>
-add_executable (app main.cpp) #include <bar.h>
-target_link_libraries (app bar foo) # 'secondary dependencies'
-```
 ## linking
   - ld.so 
   - linker는 symbol을 mapping해 준다. 
@@ -60,6 +20,7 @@ target_link_libraries (app bar foo) # 'secondary dependencies'
   - elf binary foramt이 실행 될 때. 
   - /lib/ld-linux.so.X
   - elf에 NEED entry에 SONAME이 적혀 있다. (위의 실험에서 확인해 볼 것) 
+  - SONAME을 기반으로 binary가 실행 될 때 library loading. 
 
 ## library name and version.
   - major version은 ABI가 변경되면 증가 해야 한다. 
@@ -69,7 +30,7 @@ target_link_libraries (app bar foo) # 'secondary dependencies'
 
 ## Secondary Dependencies. 
 
-위의 실험 예에서 처럼 다음과 같은 dependency가 있다고 가정해 보자. 
+다음과 같은 dependency가 있다고 가정해 보자. 
 - app -> bar -> foo. 
 - app은 foo에 대해 모른다. 
 
@@ -83,37 +44,31 @@ target_link_libraries (app bar foo) # 'secondary dependencies'
 - 결국 문제는 중간 shared lib에 dependency를 명시적으로 표현 하지 않은 상태로 build하게 되면 아무런 정보가 없기 때문에 app에서 overlinking을 시도해야 하는 문제가 발생한다. 
 
 ```
-compile : g++ -shared -o libbar.so -fPIC bar.cpp
-
+> g++ -shared -o libbar.so -fPIC bar.cpp
 > readelf -d libbar.so
 Dynamic section at offset 0xe58 contains 20 entries:
   Tag        Type                         Name/Value
 ```
 
+vs... 
+
 ```
-compile : g++ -shared -o libbar.so -fPIC bar.cpp -Wl,--no-undefined -lfoo
+> g++ -shared -o libbar.so -fPIC bar.cpp -Wl,--no-undefined -lfoo
 > readelf -d libbar.so
 Dynamic section at offset 0xe48 contains 21 entries:
   Tag        Type                         Name/Value
  0x0000000000000001 (NEEDED)             Shared library: [libfoo.so]
 ```
 
-
-
-
-
-
-
-
-
 ## Oerlinking. 
 - foo <- bar <- app 이 있는데 bar의 elf에 foo 정보가 없으면 app build시 foo 명시적으로 link해 주어야 하는데 이것을 overlinking이라 한다. 
-- 이에 대한 문제가 있는데 bar 가 foo의 update 된 버전을 원하는 경우 bar를 통해 update된 foo를 명시할 수 없기 때문에 app을 rebuild하여 foo의 새로운 버전을 link해 주어야 한다. (elf에 NEEDED entry에는 SONAME이 명시되는데 이때 major version이 나타난다.) 
+- 이에 대한 문제는 bar 가 foo의 update 된 버전을 원하는 경우 bar를 통해 update된 foo를 명시할 수 없기 때문에 app을 rebuild하여 foo의 새로운 버전을 link해 주어야 한다. (elf에 NEEDED entry에는 SONAME이 명시되는데 이때 major version이 나타난다.) 
+- overlinking `g++ -o app -lfoo -lbar` 
 
-
-
-
-
+## readelf -d libfoo.so
+- ELF format 의 entries를 보여 준다. 
+- NEEDED [SONAME] : external dependency
+- SONAME [SONAME] : so name
 
 ## Summary
 1. Loader vs. Linker : shared library가 build 되고, executable에 link되고, 실행 될때 load되는지 확인할 수 있었다. 
