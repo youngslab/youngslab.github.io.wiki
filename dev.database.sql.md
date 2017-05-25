@@ -12,13 +12,15 @@
 
 # Techniques
 
-  - range query : [link](https://stackoverflow.com/questions/3325515/sqlite-limit-offset-query)
-  `Select * from Animals LIMIT 100 OFFSET 50`
 
- 
-   
+## range query 
 
-
+* `Select * from Animals LIMIT 100 OFFSET 50 `
+* negative limit : unlimited
+* negative offset : from 0
+* references 
+  * [link](https://stackoverflow.com/questions/3325515/sqlite-limit-offset-query)
+  * [](http://sqlite.org/lang_select.html)
 
 
 # References.
