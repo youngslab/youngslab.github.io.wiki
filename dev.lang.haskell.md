@@ -2,6 +2,8 @@
 
 * algebraic data type.
 
+  - keywords : type, type variable, record(feild name)
+
 ```haskell
 data Tree a = Leaf { element :: a }
             | Fort { element :: a , 
