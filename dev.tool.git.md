@@ -12,3 +12,6 @@
 
 `git checkout -b branch origin/branch` 
 `git checkout -t origin/branch`
+
+* references 
+  * [[Git]Clone으로 받은 저장소에 브랜치로 이동하기](http://minsone.github.io/git/how-do-i-clone-all-remote-branch)
