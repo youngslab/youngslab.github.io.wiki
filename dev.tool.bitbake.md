@@ -11,4 +11,4 @@
 
 
 ## References
-- [User Manual](http://docs.openembedded.org/bitbake/html)
+- [User Manual](http://www.yoctoproject.org/docs/current/bitbake-user-manual/bitbake-user-manual.html)
