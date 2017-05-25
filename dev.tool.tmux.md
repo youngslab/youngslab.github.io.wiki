@@ -7,3 +7,8 @@
   > Edit `~/.tmux.conf` and add a line `set -g default-terminal "screen-256color"` [link]https://stackoverflow.com/a/18601007/6537196)
 
 - mouse scroll 적용
+
+
+
+## References.
+- [practical-tmux](https://mutelight.org/practical-tmux)
