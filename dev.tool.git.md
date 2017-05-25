@@ -5,6 +5,8 @@
 
 ![](https://www.git-tower.com/learn/content/01-git/04-faq/13-detached-head-when-checkout-commit/01-checkout-branch-not-commit.png)
 
+* references
+  * [What's a "detached HEAD" in Git?](https://www.git-tower.com/learn/git/faq/detached-head-when-checkout-commit)
 
 ## checkout remote branch.
 
