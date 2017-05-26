@@ -1,4 +1,14 @@
 
+
+## Tutorial - [Learn CMake's Scripting Language in 15 Minutes](http://preshing.com/20170522/learn-cmakes-scripting-language-in-15-minutes/)
+
+- if / while / 
+- Commands
+- Functions
+- "Target" has "Properties"
+
+
+
 ## Templates.
 
 ```
