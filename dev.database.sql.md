@@ -2,6 +2,13 @@
 
 
 
+
+# database types
+
+- new sql 
+  - ['구글 스패너'···막 오르는 SQL 데이터베이스 새 시대](http://www.ciokorea.com/news/34274#csidx5d16ebb0db215bd8e95097b098a2597)
+
+
 # sqlite3 
   - reuse db. 
   - bind to statement 
