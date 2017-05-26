@@ -65,10 +65,13 @@ Dynamic section at offset 0xe48 contains 21 entries:
 - 이에 대한 문제는 bar 가 foo의 update 된 버전을 원하는 경우 bar를 통해 update된 foo를 명시할 수 없기 때문에 app을 rebuild하여 foo의 새로운 버전을 link해 주어야 한다. (elf에 NEEDED entry에는 SONAME이 명시되는데 이때 major version이 나타난다.) 
 - overlinking `g++ -o app -lfoo -lbar` 
 
-## readelf -d libfoo.so
-- ELF format 의 entries를 보여 준다. 
-- NEEDED [SONAME] : external dependency
-- SONAME [SONAME] : so name
+
+## Tools
+- `nm -D libfoo.so`      : lib에서 제공 하는 function 이름. 
+- `readelf -d libfoo.so` : elf format의 entires를 보여 준다.
+  - NEEDED [SONAME] : external dependency
+  - SONAME [SONAME] : so name
+
 
 ## Summary
 1. Loader vs. Linker : shared library가 build 되고, executable에 link되고, 실행 될때 load되는지 확인할 수 있었다. 
