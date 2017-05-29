@@ -2,6 +2,22 @@
 
 # Tutorials
 
+## background
+
+* typename keyword 
+  -  typename 키워드는 .. ... 은 타입이다! 를 알려 주는 용도
+  - dependent name 이라 고 한다. ( vs non-dependent name -> int) 
+
+```
+template <class T>
+void foo() {
+   typename T::iterator iter;
+   ...
+}
+```
+
+
+
 ## [Open C++, hangout study](https://github.com/ghjang/ghjang.github.com/blob/master/_posts/2017-03-10-about-cpp-template-metaprogramming.md)
 
 - [발표 자료](https://github.com/ghjang/cpp_practical_tmp_study)
