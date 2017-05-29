@@ -23,23 +23,23 @@ constexpr int type_sfinae_test(int i) { return 1; }
 #### expression sfinae
 
 - type X와 Y가 정의 되어 있고, X는 + operator가 정의 되어 있다. 
-  ```
+```cpp
 struct X { int x_; };
 X operator + (X const& lhs, X const& rhs) { return { lhs.x_ + rhs.x_ }; }
 
 struct Y { int y_; };
-  ``` 
+``` 
 
 - 2개의 함수가 overlaoding되어 있다. 
 
-  ```cpp
+```cpp
 template <typename T>
 auto expr_sfinae_test(T t0, T t1) -> decltype(t0 + t1) 
 { return t0 + t1; }
 
 auto expr_sfinae_test(Y t0, Y t1) 
 { return t0; }
-  ```
+```
 
 
 - `expr_sfinae_test(X{ 1 }, X{ 2 }).x_; // 3` 의 경우 X가 + operator가 정의되어 있음으로 template function이 선택.
