@@ -32,5 +32,9 @@ void foo() {
 
 * [2일차 영상](https://www.youtube.com/watch?v=ZB2ODnID8O8)
   - [04. length](https://github.com/ghjang/cpp_practical_tmp_study/blob/master/src/04_length.h)
-  - 
+  - [05. ]()
+    - SFINAE > expr sfinae and type sfinae.
+
+
+  - [06. type_traits](https://github.com/ghjang/cpp_practical_tmp_study/blob/master/src/06_type_traits.cpp)
 
