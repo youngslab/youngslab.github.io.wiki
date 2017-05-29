@@ -13,5 +13,8 @@
   - numeric calculation: xxx::value
   - type calculation   : xxx::type  using f_t = Args<>::type 
   - metafunction forwarding - through inheritance. 
-- 
+
+* [2일차 영상](https://www.youtube.com/watch?v=ZB2ODnID8O8)
+  - [04. length](https://github.com/ghjang/cpp_practical_tmp_study/blob/master/src/04_length.h)
+  - 
 
