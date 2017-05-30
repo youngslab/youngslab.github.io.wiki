@@ -42,7 +42,26 @@ void foo() {
 
 * [part 3](https://www.youtube.com/watch?v=0ZiEcQbdHO4)
   - integer_sequence -> index_sequence
-  - variable template 
+  - variable template
+  - 10.tuple 
+    - tuple-like : std::pair, std::array 에 동등한 tuple api들을 적용 할 수 있다. 
+    - boost fusion은 tuple을 기반한 operation을 제공한다. 사용자 정의 struct에 index로 item을 적용 시킬 수 있다.
+    - custom structure -> tuple 변환: structured binding을 통해 to_tuple참고 할 것. 
+    - 
+
+
+```
+auto t = std::make_tuple(1,1,1);
+auto size = std::tuple_size<decltype(t)>();
+std::tuple_element_t(2, decltype(t));
+```
+
+### structured binding 
+- https://skebanga.github.io/structured-bindings/
+- decomposition이라고도 한다. 
+- auto &&[p1,p2] = object;
+- static reflection 이라고도 할 수 있다. 
+
 
 
 ### `constexpr` 
