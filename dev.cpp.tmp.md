@@ -41,7 +41,34 @@ void foo() {
 
 
 * [part 3](https://www.youtube.com/watch?v=0ZiEcQbdHO4)
-  - 
+  - integer_sequence -> index_sequence
+  - variable template 
+
+
+`constexpr` vs `const` 
+
+constexpr variable & constexpr functions 
+이것 들은 literal type 에 관련 되어야 한다. 
+void, scalar, array of literal, etc 복잡한 규칙들
+
+
+
+```
+constexpr std::size_t iterative_factorial(std::size_t i)
+{
+    std::size_t val = 1;
+    for ( ; i; --i) {
+        val *= i;
+    }
+    return val;
+}
+
+template<std::size_t... i>
+constexpr std::size_t factorials[sizeof...(i)] = {
+  iterative_factorial{i}...
+}
+```
+
 
 
 ## Exercises..
