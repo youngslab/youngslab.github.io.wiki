@@ -38,3 +38,62 @@ void foo() {
 
   - [06. type_traits](https://github.com/ghjang/cpp_practical_tmp_study/blob/master/src/06_type_traits.cpp)
 
+
+
+
+## Exercises..
+
+```
+#include <type_traits>
+#include <iostream>
+#include <functional>
+#include <tuple>
+
+
+template <int N, typename... Types> struct p;
+
+template <int N> struct p <N, int> {
+    static void value() {
+        std::cout << "integer " << N << std::endl;
+    }
+};
+
+template <int N> struct p <N, float> {
+    static void value() {
+        std::cout << "float " << N << std::endl;
+    }
+};
+
+template <int N, typename X, typename Xs> struct p <N, X, Xs> {
+    static void value() {
+        p< N, X>::value();
+        p< N+1, Xs>::value();
+    }
+};
+
+template <int N, typename X, typename... Xs> struct p <N, X, Xs...> {
+    static void value() {
+        p< N, X>::value();
+        p< N+1, Xs...>::value();
+    }
+};
+
+template<typename... Args> struct k{
+    static void value() {
+        p<0, Args...>::value();
+    }
+};
+
+template<typename... Args> 
+void warp(Args... arg) {
+    p<0, Args...>::value();
+}
+
+
+int main(){
+    // p<0, int, float, int, float >::value();
+    k<int, float, int, float >::value();
+    warp(11, 11.4f);
+}
+```
+
