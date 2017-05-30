@@ -45,14 +45,17 @@ void foo() {
   - variable template 
 
 
-`constexpr` vs `const` vs metafunction (fact<0>::value)
-- metafunction 들은 인자들이 반드시 상수여야 하며, 컴파일 타임에만 동작한다.  
-- constexpr 함수는 runtime에서도 동작한다. 
+### `constexpr` 
+- [cppreference - constexpr specifier](http://en.cppreference.com/w/cpp/language/constexpr)
+- 일반화된 상수 표현식(Generalized Constant Expression)
+- 변수, 함수, 생성자에 대해 적용 가능
+- runtime 뿐만 아니라 compile-time에도 수행 가능
+- 제약 조건 
+  - literal type에 관계되어야 한다. literal type의 조건은 까다롭다.(위의 link 참조) 
 
 
-- constexpr variable & constexpr functions 이것 들은 literal type 에 관련 되어야 한다. 
-- void, scalar, array of literal, etc 복잡한 규칙들
-- `constexpr`은 runtime 
+### [`Constant expressions'](http://en.cppreference.com/w/cpp/language/constant_expression)
+- Defines an expression that can be evaluated at compile time.
 
 
 ```
