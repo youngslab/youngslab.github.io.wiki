@@ -45,12 +45,14 @@ void foo() {
   - variable template 
 
 
-`constexpr` vs `const` 
+`constexpr` vs `const` vs metafunction (fact<0>::value)
+- metafunction 들은 인자들이 반드시 상수여야 하며, 컴파일 타임에만 동작한다.  
+- constexpr 함수는 runtime에서도 동작한다. 
 
-constexpr variable & constexpr functions 
-이것 들은 literal type 에 관련 되어야 한다. 
-void, scalar, array of literal, etc 복잡한 규칙들
 
+- constexpr variable & constexpr functions 이것 들은 literal type 에 관련 되어야 한다. 
+- void, scalar, array of literal, etc 복잡한 규칙들
+- `constexpr`은 runtime 
 
 
 ```
