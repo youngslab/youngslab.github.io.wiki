@@ -43,7 +43,7 @@ void foo() {
 
 ## Exercises..
 
-```
+```cpp
 #include <type_traits>
 #include <iostream>
 #include <functional>
