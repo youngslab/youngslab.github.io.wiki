@@ -155,7 +155,10 @@ int main(){
 # Resources.
 
 * articles
-
+  - [What Does Haskell Have to Do with C++?](https://bartoszmilewski.com/2009/10/21/what-does-haskell-have-to-do-with-c/) by Bartosz Milewski 
+  - [Tiny Metaprogramming Library](http://ericniebler.com/2014/11/13/tiny-metaprogramming-library/) by Eric Niebler
+  - [Simple C++11 metaprogramming part1](http://pdimov.com/cpp2/simple_cxx11_metaprogramming.html) by Peter Dimov
+  - [Simple C++11 metaprogramming part2](http://pdimov.com/cpp2/simple_cxx11_metaprogramming_2.html)
 * videos
   - [CppCon 2015: Louis Dionne “C++ Metaprogramming: A Paradigm Shift"](https://www.youtube.com/watch?v=cg1wOINjV9U)
   - [C++ Now 2016: Louis Dionne: Metaprogramming for dummies](https://www.youtube.com/watch?v=a1doqFAumCk&index=9&list=PL_AKIMJc4roU0F3w20Ac77YeOFyvFmaJD)
