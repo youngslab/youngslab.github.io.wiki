@@ -154,6 +154,14 @@ int main(){
 
 # Resources.
 
+* articles
+
+* videos
+  - [CppCon 2015: Louis Dionne “C++ Metaprogramming: A Paradigm Shift"](https://www.youtube.com/watch?v=cg1wOINjV9U)
+  - [C++ Now 2016: Louis Dionne: Metaprogramming for dummies](https://www.youtube.com/watch?v=a1doqFAumCk&index=9&list=PL_AKIMJc4roU0F3w20Ac77YeOFyvFmaJD)
+  - [C++ Now 2016: Louis Dionne: Metaprogramming for the brave](https://www.youtube.com/watch?v=UXwWXHrvTug&index=16&list=PL_AKIMJc4roU0F3w20Ac77YeOFyvFmaJD)
+
+
 * books 
   - [c++ template metaprogramming](http://ultra.sdk.free.fr/misc/docs/Addison.Wesley.C++.Template.Metaprogramming.Concepts.Tools.and.Techniques.from.Boost.and.Beyond.pdf)
   - [practical c++ metaprogramming](https://ejz.ru/pdf/Practical%20C%2B%2B%20Metaprogramming.pdf)
