@@ -151,3 +151,9 @@ int main(){
 }
 ```
 
+
+# Resources.
+
+- book) [c++ template metaprogramming](http://ultra.sdk.free.fr/misc/docs/Addison.Wesley.C++.Template.Metaprogramming.Concepts.Tools.and.Techniques.from.Boost.and.Beyond.pdf)
+- book) [practical c++ metaprogramming](https://ejz.ru/pdf/Practical%20C%2B%2B%20Metaprogramming.pdf)
+
