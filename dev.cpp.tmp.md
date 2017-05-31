@@ -154,6 +154,7 @@ int main(){
 
 # Resources.
 
-- book) [c++ template metaprogramming](http://ultra.sdk.free.fr/misc/docs/Addison.Wesley.C++.Template.Metaprogramming.Concepts.Tools.and.Techniques.from.Boost.and.Beyond.pdf)
-- book) [practical c++ metaprogramming](https://ejz.ru/pdf/Practical%20C%2B%2B%20Metaprogramming.pdf)
-
+* books 
+  - [c++ template metaprogramming](http://ultra.sdk.free.fr/misc/docs/Addison.Wesley.C++.Template.Metaprogramming.Concepts.Tools.and.Techniques.from.Boost.and.Beyond.pdf)
+  - [practical c++ metaprogramming](https://ejz.ru/pdf/Practical%20C%2B%2B%20Metaprogramming.pdf)
+  - [Modern C++ Design: Generic Programming and Design Patterns Applied](https://dzo.es/C-CPP/Addison.Wesley.Modern.C++%20Design%20Generic%20Programming%20and%20Design%20Patterns%20Applied.pdf)
