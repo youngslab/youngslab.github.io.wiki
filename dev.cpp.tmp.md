@@ -154,6 +154,11 @@ int main(){
 
 # Resources.
 
+* tutorials
+  - Open C++ hangout study
+    - [videos](https://github.com/ghjang/ghjang.github.com/blob/master/_posts/2017-03-10-about-cpp-template-metaprogramming.md)
+    - [발표 자료](https://github.com/ghjang/cpp_practical_tmp_study)
+
 * articles
   - [What Does Haskell Have to Do with C++?](https://bartoszmilewski.com/2009/10/21/what-does-haskell-have-to-do-with-c/) by Bartosz Milewski 
   - [Tiny Metaprogramming Library](http://ericniebler.com/2014/11/13/tiny-metaprogramming-library/) by Eric Niebler
