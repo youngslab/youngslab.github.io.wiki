@@ -3,7 +3,7 @@
 # Unit Test Naming
 
 
-# [7 Popular Unit Test Naming Conventions](7 Popular Unit Test Naming Conventions)
+# [7 Popular Unit Test Naming Conventions](https://dzone.com/articles/7-popular-unit-test-naming)
 
 1. MethodName_StateUnderTest_ExpectedBehavior
   - isAdult_AgeLessThan18_False
