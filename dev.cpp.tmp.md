@@ -151,6 +151,22 @@ int main(){
 }
 ```
 
+## Part4. 
+  - metafunction class
+  - usage `metafunction_class::lambda<int>::type>`
+  - definition 
+
+```
+struct metafunction_class
+{
+    template <typename T>
+    struct lambda
+    {
+        using type = T;
+    };
+};
+```
+
 
 # Resources.
 
