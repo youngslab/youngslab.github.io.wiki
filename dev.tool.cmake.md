@@ -1,5 +1,16 @@
 
 
+
+
+
+## article - [Idio[ma]tic Cmake](https://asmbits.blogspot.com/2017/06/idiomatic-cmake.html)
+
+* Summary : APPEND vs. APPEND_STRING 
+* list는 semicolon으로 구분되어 있는 string 과 같다
+  - `set(SOMETHING A B)` 와 `set(SOMETHING "A;B")`은 같음. 
+* APPEND는 list로(즉 세미콜론이 추가 됨) APPEND_STRING은 RAW한 string을 추가 한다. 
+
+
 ## Tutorial - [Learn CMake's Scripting Language in 15 Minutes](http://preshing.com/20170522/learn-cmakes-scripting-language-in-15-minutes/)
 
 - if / while / 
