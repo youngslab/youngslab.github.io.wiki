@@ -21,6 +21,11 @@ void foo() {
 
 
 
+## open C++, hangout study - by 윤훈남님
+- 영상 목록
+  1. 
+  2. [2017.04.28_template_study](https://www.youtube.com/watch?v=oI3_SS_mXDs)
+
 ## [Open C++, hangout study](https://github.com/ghjang/ghjang.github.com/blob/master/_posts/2017-03-10-about-cpp-template-metaprogramming.md)
 
 - [발표 자료](https://github.com/ghjang/cpp_practical_tmp_study)
