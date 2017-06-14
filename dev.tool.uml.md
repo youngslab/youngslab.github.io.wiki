@@ -4,12 +4,14 @@
 
 ![](http://www.nextree.co.kr/content/images/2016/09/--6-----------.png)
 
-* generalization : 
+* generalization : inheritance. `is a` relationship
+  - ex) animal & dog
+
+* realization:  : interface 구현. 
 
 * dependency : 다른 객체에 대한 참조. 유지 하지 않음. 
 
-* Realization: 
-
+* assotiation : 다른 객체에 대한 참조. 유지. 필드.
 
 * composition : `part-of` or strong `has-a` relationship. 같은 생명 주기. 
 
@@ -21,10 +23,6 @@
 
   ![](http://cfile30.uf.tistory.com/image/1429B30E4B8351155F20CB)
 
-
-* inheritance : `is a`
-
-  * ex) animal & dog
 
 
 ## References
