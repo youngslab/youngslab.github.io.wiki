@@ -9,3 +9,22 @@ template<typename T> struct has_resize {
   static constexpr bool value = sizeof(check<T>(nullptr)) == sizeof(char);
 };
 ```
+
+### 4.
+
+```cpp
+void cpp_print(std::string s) { 
+  if (s.find("%d") != string::npos) 
+    throw runtime_error("err: lack parameters");
+  std::cout << s;
+}
+
+template<typename X, typename ... Xs> 
+void cpp_print(std::string s, X x, Xs ... args) {
+  auto pos = s.find("%d");
+  if (pos == string::npos) 
+    throw runtime_error("err: more parameters");
+  std::cout << x;
+  cpp_print(s.substr(pos+2), args...);
+}
+```
