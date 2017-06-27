@@ -36,6 +36,9 @@ void foo() {
     - type lifting        : 특정 연산이 좀더 큰 T에 의존하도록 들어올리는 과정. 상속에서 아래는 특수화, 위로는 일반화.. 일반화 과정을 type lifting 이라고 한다. 
 
 
+    - regular types
+      - [slide](https://www.slideshare.net/ilio-catallo/regular-types-in-c)
+
 
 ## [Open C++, hangout study](https://github.com/ghjang/ghjang.github.com/blob/master/_posts/2017-03-10-about-cpp-template-metaprogramming.md)
 
