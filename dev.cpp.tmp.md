@@ -26,6 +26,17 @@ void foo() {
   1. 
   2. [2017.04.28_template_study](https://www.youtube.com/watch?v=oI3_SS_mXDs)
 
+
+
+  - [2017.06.26_template_study]
+    - generic programming : 알고리즘과 type을 분리 시킬 수 있다. 
+    - regular type        : type과 type을 연결하는 고속도록를 연결 하기 위한 목표 타입 - integer  . 
+    - type trait          : type공간 안에서 연산. type이 output.
+    - policy              : type이 고정된 상태에서 값들 간의 연산. ( +, -, *, ... T() )
+    - type lifting        : 특정 연산이 좀더 큰 T에 의존하도록 들어올리는 과정. 상속에서 아래는 특수화, 위로는 일반화.. 일반화 과정을 type lifting 이라고 한다. 
+
+
+
 ## [Open C++, hangout study](https://github.com/ghjang/ghjang.github.com/blob/master/_posts/2017-03-10-about-cpp-template-metaprogramming.md)
 
 - [발표 자료](https://github.com/ghjang/cpp_practical_tmp_study)
@@ -63,6 +74,9 @@ auto t = std::make_tuple(1,1,1);
 auto size = std::tuple_size<decltype(t)>();
 std::tuple_element_t(2, decltype(t));
 ```
+
+
+
 
 ### structured binding 
 - https://skebanga.github.io/structured-bindings/
