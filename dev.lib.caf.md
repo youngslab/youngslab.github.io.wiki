@@ -7,3 +7,4 @@
 
 
 - [wiki](https://github.com/actor-framework/actor-framework/wiki)
+- [doc](http://matthias.vallentin.net/slides/berkeley-cpp-summit-caf.pdf)
