@@ -2,6 +2,8 @@
 - [constexpr quicksort in C++17](http://playfulprogramming.blogspot.kr/2017/06/constexpr-quicksort-in-c17.html)
   - summary: c++17으로 quick sort를 template meta programming으로 구현함. 주의 깊게 integral_constant, type-list를 활용한 예제
 
+- [ Regular Type - slide](https://www.slideshare.net/ilio-catallo/regular-types-in-c)
+
 
 # Tutorials
 
