@@ -2,7 +2,6 @@
 - [constexpr quicksort in C++17](http://playfulprogramming.blogspot.kr/2017/06/constexpr-quicksort-in-c17.html)
   - summary: c++17으로 quick sort를 template meta programming으로 구현함. 주의 깊게 integral_constant, type-list를 활용한 예제
 
-- [ Regular Type - slide](https://www.slideshare.net/ilio-catallo/regular-types-in-c)
 
 
 # Tutorials
@@ -27,6 +26,14 @@ void foo() {
 - 영상 목록
   1. 
   2. [2017.04.28_template_study](https://www.youtube.com/watch?v=oI3_SS_mXDs)
+  3. [2017.05.05_template_study] 
+    - [ADL](http://en.cppreference.com/w/cpp/language/adl) (Argument Dependent Lookup or Koening lookup)
+    - 괄호가 있다고 해서 함수 인가? 
+    - 조건 
+      1. ADL은 함수 이름이어야 한다.
+      2. unqualified name 이어야 한다. 
+        qualified -> std::swap(m1, m2) - adl 적용 불가
+        unqualified -> using std::swap; swap(m1, m2) - adl 사용 가능. 
 
 
 
