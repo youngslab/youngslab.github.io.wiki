@@ -43,10 +43,12 @@ void foo() {
     - type trait          : type공간 안에서 연산. type이 output.
     - policy              : type이 고정된 상태에서 값들 간의 연산. ( +, -, *, ... T() )
     - type lifting        : 특정 연산이 좀더 큰 T에 의존하도록 들어올리는 과정. 상속에서 아래는 특수화, 위로는 일반화.. 일반화 과정을 type lifting 이라고 한다. 
-
-
     - regular types
       - [slide](https://www.slideshare.net/ilio-catallo/regular-types-in-c)
+
+  - [2017.07.03]
+    - functor : 2개의 공간이 존재하고, 한개의 공간안의 패턴을 다른 공간에 맵핑 할 수 있는. 
+    - category theory : 세상의 존재하는 모든 pattern 을 점과 선으로 구성 시킬 수 있다. 
 
 
 ## [Open C++, hangout study](https://github.com/ghjang/ghjang.github.com/blob/master/_posts/2017-03-10-about-cpp-template-metaprogramming.md)
