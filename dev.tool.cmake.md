@@ -1,5 +1,8 @@
 
 
+## Cross compile for YOCTO
+
+* [how to generate a toolchain file of yocto](https://stackoverflow.com/questions/41964891/yocto-sdk-with-cmake-toolchain-file)
 
 
 
