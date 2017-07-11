@@ -1,5 +1,27 @@
 
 
+
+# Polyglot
+
+* 정의 
+  - '패러다임을 달리 하는 여러 개발 언어를 자유롭게 구사하는 것'
+
+* 언어의 발전방향 . 간결성
+* 
+
+### ref
+* https://swalloow.github.io/polyglot-programming
+
+
+
+
+
+
+
+
+
+
+
 # paradigms 
 
 1. history
