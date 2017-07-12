@@ -91,6 +91,17 @@ std::tuple_element_t(2, decltype(t));
 
 
 
+### decltype vs. result_of & declval
+- `result_of` :  was introduced in Boost, and then included in TR1, and finally in C++0x. Therefore result_of has an advantage that is backward-compatible (with a suitable library).
+
+- `decltype` : is an entirely new thing in C++0x, does not restrict only to return type of a function, and is a language feature.
+
+- `declval`: Converts any type T to a reference type, making it possible to use member functions in decltype expressions without the need to go through constructors.
+  - [link](http://en.cppreference.com/w/cpp/utility/declval)
+  ```
+
+  ```
+
 
 ### structured binding 
 - https://skebanga.github.io/structured-bindings/
