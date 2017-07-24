@@ -25,7 +25,7 @@
 
 ## Templates.
 
-```
+``` cmake
 CMAKE_MINIMUM_REQUIRED (VERSION 2.6)
 
 # project configurations. 
@@ -40,6 +40,13 @@ set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
 add_subdirectory (mediabrowser)
-
-
 ```
+
+# Cross Compile using cmake 
+
+http://www.vtk.org/Wiki/CMake_Cross_Compiling#Setting_up_the_system_and_toolchain
+CMAKE_C_COMPILER.. Etc. 이런 것들을 setting한 .cmake 파일 들을 만들어 놓고. 아래 와 같이 빌드하면.. 
+
+cmake -DCMAKE_TOOLCHAIN_FILE=~/Toolchain-eldk-ppc74xx.cmake .
+
+
