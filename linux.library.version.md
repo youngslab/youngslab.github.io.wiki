@@ -22,11 +22,13 @@ string(REPLACE ";" ""
 
 set_target_properties(XXX PROPERTIES 
   VERSION ${XXX_VERSION}
-  SONAME ${XXX_VERSION})
+  SOVERSION ${XXX_VERSION})
 
 message(STATUS "Version : ${XXX_VERSION}")
 ```
 
+> SOVERSION: What version number is this target.
+> For shared libraries VERSION and SOVERSION can be used to specify the build version and api version respectively. When building or installing appropriate symlinks are created if the platform supports symlinks and the linker supports so-names. If only one of both is specified the missing is assumed to have the same version number. For shared libraries and executables on Windows the VERSION attribute is parsed to extract a "major.minor" version number. These numbers are used as the image version of the binary.
 
 
 * [CMake: How to split strings across multiple lines?)](https://stackoverflow.com/questions/7637539/cmake-how-to-split-strings-across-multiple-lines)
