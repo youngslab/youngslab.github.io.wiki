@@ -50,3 +50,6 @@ CMAKE_C_COMPILER.. Etc. 이런 것들을 setting한 .cmake 파일 들을 만들�
 cmake -DCMAKE_TOOLCHAIN_FILE=~/Toolchain-eldk-ppc74xx.cmake .
 
 
+# [variables](https://cmake.org/Wiki/CMake_Useful_Variables/Logging_Useful_Variables)
+  - CMAKE_CURRENT_BINARY_DIR
+
