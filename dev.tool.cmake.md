@@ -53,3 +53,6 @@ cmake -DCMAKE_TOOLCHAIN_FILE=~/Toolchain-eldk-ppc74xx.cmake .
 # [variables](https://cmake.org/Wiki/CMake_Useful_Variables/Logging_Useful_Variables)
   - CMAKE_CURRENT_BINARY_DIR
 
+# define preprocessor
+  - `target_compile_definitions(my_target PRIVATE FOO=1 BAR=1)`
+   
