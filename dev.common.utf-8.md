@@ -3,4 +3,6 @@ UTF-8 인코딩은 유니코드 한 문자를 나타내기 위해 1바이트에�
 
 
 - [한글 인코딩 종류 및 문제점 파악하기 (UTF-8 vs. EUC-KR)](http://studyforus.tistory.com/167)
+- [문자열 인코딩의 모든 것 ! (Unicode/UTF-8/ANSI)](http://ssaemo.tistory.com/28)
+
 
