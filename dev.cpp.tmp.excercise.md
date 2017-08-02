@@ -19,6 +19,7 @@ void cpp_print(std::string s) {
   std::cout << s;
 }
 
+
 template<typename X, typename ... Xs> 
 void cpp_print(std::string s, X x, Xs ... args) {
   auto pos = s.find("%d");
@@ -26,5 +27,28 @@ void cpp_print(std::string s, X x, Xs ... args) {
     throw runtime_error("err: more parameters");
   std::cout << x;
   cpp_print(s.substr(pos+2), args...);
+}
+```
+
+
+### element_type metafunction
+  - specialization을 할 때 혹시 template template parameter로 할 수 있는가? YES. 
+
+```
+template<typename T>
+struct element_type; 
+
+template<template<typename, typename> class Container, typename Element>
+struct element_type<Container<Element, std::allocator<Element>>> 
+{
+    using type = Element;
+};
+
+
+int main() {    
+    std::vector<int> x {1};
+    using elm = element_type<std::vector<int>>::type;
+    std::cout << typeid(elm).name() << std::endl;
+    return -1;
 }
 ```
