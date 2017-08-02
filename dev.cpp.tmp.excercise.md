@@ -33,7 +33,7 @@ void cpp_print(std::string s, X x, Xs ... args) {
 
 ### element_type metafunction
   - specialization을 할 때 혹시 template template parameter로 할 수 있는가? YES. 
-
+  - stl내의 container를 template으로 받는 경우 allocator까지 고려해야 한다. 
 ```cpp
 template<typename T>
 struct element_type; 
