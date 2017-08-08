@@ -20,6 +20,12 @@
 # Techniques
 
 
+## Multiple Access (read/wirte) from multiple processes
+
+* [Can I read and write to a SQLite database concurrently from multiple connections?](https://stackoverflow.com/questions/10325683/can-i-read-and-write-to-a-sqlite-database-concurrently-from-multiple-connections)
+  -  3.7 버전 이상 부터 journal_mode 가 WAL로 변경 해 주어야 writing중에 read가 가능하다. (default는 disabled)
+
+
 ## range query 
 
 * `Select * from Animals LIMIT 100 OFFSET 50 `
